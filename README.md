@@ -1,37 +1,52 @@
 # Car Rental Portal
 
-A PHP and MySQL web application for browsing vehicles and managing rental bookings. It includes a customer-facing site and an administration area for maintaining vehicles, bookings, and portal content.
+A web-based car rental platform that brings vehicle discovery, customer accounts, and rental booking workflows together. It includes a public-facing vehicle catalogue and an administration area for managing rental operations and website content.
 
-## Technologies
+## Project Overview
 
-- PHP with PDO and the PDO MySQL extension
-- MySQL
-- HTML, CSS, and JavaScript
+The portal supports two main sides of a rental business:
 
-## Features
+- **Customers:** Browse and search available vehicles, review vehicle details, check availability, create accounts, and manage their bookings.
+- **Administrators:** Maintain vehicle and brand listings, oversee bookings and users, and manage customer enquiries and portal content.
 
-- Browse, search, and view vehicle listings
-- Check availability and manage customer bookings
-- Customer registration, profile, booking history, and testimonials
-- Administration pages for vehicles, brands, bookings, users, and testimonials
-- Manage contact information, pages, subscriber records, and enquiries
+## Key Features
 
-## Requirements
+- Vehicle catalogue with search and listing pages
+- Vehicle details and availability checking
+- Customer registration and account management
+- Rental booking management and booking history
+- Customer testimonials
+- Administration of vehicles, brands, bookings, and users
+- Management of contact information, website pages, subscribers, and enquiries
 
-- Apache with PHP
-- MySQL
-- PHP PDO and PDO MySQL extensions
+## Technology Stack
 
-XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
+- **Backend:** PHP
+- **Database:** MySQL
+- **Database access:** PDO / PDO MySQL
+- **Frontend:** HTML, CSS, JavaScript
 
-## Installation
+## Main Areas
 
-1. Copy the `carrental/` directory into your web server's document root.
-2. Create a MySQL database named `carrental`.
-3. Import [`SQL File/carrental.sql`](SQL%20File/carrental.sql) into that database.
-4. Configure the database settings in:
-   - `carrental/includes/config.php`
-   - `carrental/admin/includes/config.php`
-5. Open `http://localhost/carrental/` in a browser. The administration area is at `http://localhost/carrental/admin/`.
+| Area | Purpose |
+|---|---|
+| Customer-facing portal | Discover vehicles, check availability, and make bookings |
+| Customer account | Manage profile details and review booking history |
+| Administration | Manage vehicles, brands, bookings, users, and site content |
+| Database | Store vehicle, customer, booking, and portal records |
 
-Use local development credentials in the configuration files. Do not commit production database credentials or real customer data.
+## Project Purpose
+
+This project explores the core workflows of an online vehicle-rental service, from browsing a vehicle to managing bookings and the operational records behind the service.
+
+## Developer
+
+**Designed and developed by Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
+
+- **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
+- **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
+- **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
+
+---
+
+*A PHP and MySQL project focused on vehicle listings and rental operations.*
