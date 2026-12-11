@@ -1,23 +1,37 @@
 # Car Rental Portal
 
-This repository contains a packaged PHP and MySQL car-rental portal project. The source archive is provided as a ZIP file in the repository.
+A PHP and MySQL web application for browsing vehicles and managing rental bookings. It includes a customer-facing site and an administration area for maintaining vehicles, bookings, and portal content.
 
-## Repository Contents
+## Technologies
 
-The repository currently provides the project as a ZIP archive. Download the archive from the repository, extract it locally, and review any included project documentation before configuring or running the application.
+- PHP with PDO and the PDO MySQL extension
+- MySQL
+- HTML, CSS, and JavaScript
 
-## Getting Started
+## Features
 
-1. Open the repository's file list and download the ZIP archive.\n2. Extract it on your computer.\n3. Follow the setup instructions included with the extracted source.\n4. Configure the required local database or environment settings before running it.
+- Browse, search, and view vehicle listings
+- Check availability and manage customer bookings
+- Customer registration, profile, booking history, and testimonials
+- Administration pages for vehicles, brands, bookings, users, and testimonials
+- Manage contact information, pages, subscriber records, and enquiries
 
-## Developer
+## Requirements
 
-Developed by **Gad Ishimwe**, Full-Stack Developer based in Rwanda.
+- Apache with PHP
+- MySQL
+- PHP PDO and PDO MySQL extensions
 
-- **Portfolio:** https://gadishimwe.vercel.app
-- **GitHub:** https://github.com/gadishiimwe
-- **LinkedIn:** https://www.linkedin.com/in/gad-ishimwe/
+XAMPP, WAMP, or an equivalent local PHP/MySQL stack can provide these services.
 
----
+## Installation
 
-Project development and repository maintenance by **Gad Ishimwe**.
+1. Copy the `carrental/` directory into your web server's document root.
+2. Create a MySQL database named `carrental`.
+3. Import [`SQL File/carrental.sql`](SQL%20File/carrental.sql) into that database.
+4. Configure the database settings in:
+   - `carrental/includes/config.php`
+   - `carrental/admin/includes/config.php`
+5. Open `http://localhost/carrental/` in a browser. The administration area is at `http://localhost/carrental/admin/`.
+
+Use local development credentials in the configuration files. Do not commit production database credentials or real customer data.
