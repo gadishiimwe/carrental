@@ -38,15 +38,12 @@ The portal supports two main sides of a rental business:
 ## Project Purpose
 
 This project explores the core workflows of an online vehicle-rental service, from browsing a vehicle to managing bookings and the operational records behind the service.
+---
 
 ## Developer
 
-**Designed and developed by Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
+**Gad Ishimwe** — Full-Stack Developer and Digital Product Builder based in Kigali, Rwanda.
 
 - **GitHub:** [@gadishiimwe](https://github.com/gadishiimwe)
 - **Portfolio:** [gadishimwe.vercel.app](https://gadishimwe.vercel.app)
 - **LinkedIn:** [Gad Ishimwe](https://www.linkedin.com/in/gad-ishimwe/)
-
----
-
-*A PHP and MySQL project focused on vehicle listings and rental operations.*
